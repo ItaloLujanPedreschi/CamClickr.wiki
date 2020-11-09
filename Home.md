@@ -1,1 +1,1 @@
-Welcome to the CamClickr wiki!
+MVP List
