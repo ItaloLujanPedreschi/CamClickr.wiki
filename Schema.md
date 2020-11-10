@@ -37,6 +37,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
+|name|string|not null|
 |url|string|not null|
 |description|text|
 |created_at|date|not null|
