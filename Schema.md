@@ -23,6 +23,7 @@
 |user_id|integer|not null, indexed, foreign key|
 |album_id|integer|indexed, foreign key|
 |url|string|not null|
+|description|text|
 |created_at|date|not null|
 |updated_at|date|not null|
  * user_id references users
@@ -37,6 +38,7 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |url|string|not null|
+|description|text|
 |created_at|date|not null|
 |updated_at|date|not null|
  * user_id references users
