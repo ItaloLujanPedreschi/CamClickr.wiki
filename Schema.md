@@ -21,8 +21,6 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
-|album_id|integer|indexed, foreign key|
-|url|string|not null|
 |description|text|
 |created_at|date|not null|
 |updated_at|date|not null|
@@ -38,7 +36,6 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |name|string|not null|
-|url|string|not null|
 |description|text|
 |created_at|date|not null|
 |updated_at|date|not null|
