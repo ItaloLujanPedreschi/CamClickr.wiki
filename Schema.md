@@ -26,9 +26,7 @@
 |created_at|date|not null|
 |updated_at|date|not null|
  * user_id references users
- * index on author_id
- * album_id references albums
- * index on album_id
+ * index on user_id
 
 ## albums
 
