@@ -1,15 +1,25 @@
 ### Frontend Routes
 
+* Root
+  * App
+    * Header
+    * Body
+    * Footer
+
 * /
-  * Splash
+  * HomeHeaderContainer
+  * HomePageContainer
 * /login
-  * SessionForm
+  * EmptyHeaderContainer
+  * SessionFormContainer
 * /signup
-  * SessionForm
-* /users/:userId
-  * ProfileComponent
-  * AlbumIndex
-    * AlbumIndexItem
+  * EmptyHeaderContainer
+  * SessionFormContainer
+* /explore
+  * PhotoIndexContainer
+* /photos/:displayName/:photoId
+  * PhotoShowHeaderContainer
+  * PhotoShowContainer
 * /albums/new
   * AlbumForm
 * /albums/:albumId
