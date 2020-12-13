@@ -41,6 +41,20 @@
  * user_id references users
  * index on author_id
 
+## album_photo_link
+
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|album_id|integer|not null, indexed, foreign key|
+|photo_id|integer|not null, indexed, foreign key|
+|created_at|date|not null|
+|updated_at|date|not null|
+ * photo_id references photo
+ * index on photo_id
+ * album_id references album
+ * index on album_id
+
 ## comments
 
 |column name|data type|details|
@@ -48,7 +62,6 @@
 |id|integer|not null, primary key|
 |user_id|integer|not null, indexed, foreign key|
 |photo_id|integer|not null, indexed, foreign key|
-|parent_comment_id|integer|indexed, foreign key|
 |body|string|not null|
 |created_at|date|not null|
 |updated_at|date|not null|
@@ -56,5 +69,26 @@
  * index on author_id
  * photo_id references photos
  * index on photo_id
- * parent_comment_id references comments
- * index on parent_comment_id
+
+## tags
+
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|name|string|not null|
+|created_at|date|not null|
+|updated_at|date|not null|
+
+## tag_photo_link
+
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|tag_id|integer|not null, indexed, foreign key|
+|photo_id|integer|not null, indexed, foreign key|
+|created_at|date|not null|
+|updated_at|date|not null|
+ * photo_id references photo
+ * index on photo_id
+ * tag_id references album
+ * index on tag_id
