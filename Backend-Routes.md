@@ -32,5 +32,10 @@
 
 ### comments
 
-* POST /api/photos/:photo_id - make a comment on a photo
-* DELETE /api/photos/:photo_id - delete a comment on a photo
+* POST /api/comments - make a comment on a photo
+* DELETE /api/phocommentsos/:id - delete a comment on a photo
+
+### tags
+
+* POST /api/tags - add a tag
+* DELETE /api/tags/:id - delete a tag
