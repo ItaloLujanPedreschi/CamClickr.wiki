@@ -20,7 +20,20 @@
 * /photos/:displayName/:photoId
   * PhotoShowHeaderContainer
   * PhotoShowContainer
-* /albums/new
+     * CommentsIndex
+     * CommentForm
+     * TagsIndex
+     * TagForm
+* /photos/upload
+  * PhotoForm
+* /photos/:photoId
+  * PhotoComponent
+  * PhotosIndex
+    * PhotosIndexItem
+  * AlbumsIndex
+* /photos/:photoId/edit
+  * PhotoForm
+* /photos/organize/new_set
   * AlbumForm
 * /albums/:albumId
   * AlbumComponent
@@ -28,11 +41,3 @@
     * PhotosIndexItem
 * /albums/:albumId/edit
   * AlbumForm
-* /photos/new
-  * PhotoForm
-* /photos/:photoId
-  * PhotoComponent
-  * PhotosIndex
-    * PhotosIndexItem
-* /photos/:photoId/edit
-  * PhotoForm
